@@ -126,7 +126,7 @@ $ `sudo make-ssl-cert generate-default-snakeoil --force-overwrite` \
 \
 Enable ssl modules \
 $ `sudo a2ensite default-ssl` \
-$ `sudo a2enmod ssl`
+$ `sudo a2enmod ssl` \
 $ `systemctl reload apache2` 
 
 \
@@ -136,6 +136,7 @@ $ `systemctl reload apache2`
    $ `wget https://github.com/mozilla/pdf.js/releases/download/v2.13.216/pdfjs-2.13.216-dist.zip` \
    $ `unzip pdfjs-2.13.216-dist.zip -d pdfjs` \
    $ `sudo cp -a pdfjs /var/www/html` \
+
 \
 2) Edit appsettings.conf and add Viewer path \
    $ `sudo nano /etc/healthyweb/appsettings.conf` 
@@ -154,7 +155,8 @@ Change \
 To \
     `Timeout 1500` \
 \
-$ `systemctl restart apache2`
+$ `systemctl restart apache2` \
+
 \
 2) Change application settings\
 $ `sudo nano /etc/healthyweb/appsettings.conf`
