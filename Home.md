@@ -154,7 +154,7 @@ Change \
 To \
     `Timeout 1500` \
 \
-$ `systemctl restart apache2` \
+$ `systemctl restart apache2`
 \
 2) Change application settings\
 $ `sudo nano /etc/healthyweb/appsettings.conf`
