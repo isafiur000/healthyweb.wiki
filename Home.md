@@ -145,16 +145,16 @@ $ `systemctl reload apache2`
 ``` 
  
 \
-\   
+\ 
 **Increase web application Timeout on inactive**
 1) ALter apace2 setting \
-$ `sudo nano /etc/apache2/apache2.conf`
+$ `sudo nano /etc/apache2/apache2.conf` \
 Change \
     `Timeout 300` \
 To \
     `Timeout 1500` \
 \
-$ `systemctl restart apache2`
+$ `systemctl restart apache2` \
 \
 2) Change application settings\
 $ `sudo nano /etc/healthyweb/appsettings.conf`
