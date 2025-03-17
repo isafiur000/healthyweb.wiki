@@ -169,7 +169,7 @@ SessionTimeOut="1500"
 **Camus Video chat setup**
 \
 a) Install camus (for video chat) \
-$ `sudo snap install camus` \
+$ `sudo snap install camus` 
 
 \
 b) Apache2 Reverse proxy (for camus) \
@@ -213,7 +213,7 @@ and add
 
 \
 e) Restart \
-$ `systemctl restart apache2` \
+$ `systemctl restart apache2`
 
 \
 f) Set TURN server \
@@ -223,10 +223,12 @@ $ `sudo snap set camus turn.port=staticauth.openrelay.metered.ca:443?transport=t
 Get Configuration \
  $ `sudo snap get camus turn` \
 
-\\
+\
+\
 OR
 
-\\
+\
+\
 g) Use Twilio as Turn server for Camus \
 i) Log into https://console.twilio.com/ \
    Get Account SID and Auth Token in Account Info section \
