@@ -53,12 +53,14 @@ iv) Download and Install healthyweb web application \
 \
 \
 v) Create symlink to executable \
-   $ sudo ln -s /usr/bin/healthyweb /usr/lib/cgi-bin/healthyweb \
+   $ `sudo ln -s /usr/bin/healthyweb /usr/lib/cgi-bin/healthyweb` \
 \
 \
-vi) Direct your client browser to http://<ip>/cgi-bin/healthyweb \
+vi) Direct your client browser to `http://<ip>/cgi-bin/healthyweb` \
 
-
+\
+\
+\
 
 ##**TO UPDATE EXISTING APPLICATION**
 
