@@ -84,7 +84,7 @@ $ `sudo cp appsettings.conf /etc/healthyweb/appsettings.conf` \
 **To Redirect webpage** \
 $ `sudo nano /var/www/html/index.html`
 \
-Copy and paste following and save \
+Copy and paste following and save 
 ```
 <!DOCTYPE html>
 <html>
@@ -106,7 +106,7 @@ $ `sudo a2enmod headers` \
 \
 $ `sudo nano /etc/apache2/apache2.conf` \
 \
-Change to look as \
+Change to look as 
 ```
 <Directory /var/www/>
 	Options Indexes FollowSymLinks
@@ -115,22 +115,24 @@ Change to look as \
 	Header set Access-Control-Allow-Origin "*"
 </Directory>
 ```
+
 \
 \
+**Enable SSL in Apache2**
+\
+$ `sudo apt install ssl-cert` \
+$ `sudo make-ssl-cert generate-default-snakeoil --force-overwrite` \
+\
+Enable ssl modules \
+$ `sudo a2ensite default-ssl` \
+$ `sudo a2enmod ssl`
+$ `systemctl reload apache2` \
 
-##**Enable SSL in Apache2**
+\
+\
+\
 
-$ sudo apt install ssl-cert
-$ sudo make-ssl-cert generate-default-snakeoil --force-overwrite
-
-Enable ssl modules
-$ sudo a2ensite default-ssl
-$ sudo a2enmod ssl
-$ systemctl reload apache2
-
-
-
-##**Install Mozilla's pdf.js**
+**Install Mozilla's pdf.js**
 1) Get files and copy to Document Root
    $ wget https://github.com/mozilla/pdf.js/releases/download/v2.13.216/pdfjs-2.13.216-dist.zip
    $ unzip pdfjs-2.13.216-dist.zip -d pdfjs
