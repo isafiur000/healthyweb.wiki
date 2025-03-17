@@ -172,7 +172,8 @@ a) Install camus (for video chat) \
 $ `sudo snap install camus` 
 
 \
-b) Apache2 Reverse proxy (for camus) \
+b) Apache2 Reverse proxy (for camus)
+\
 1) Enable modules \
 $ `sudo a2enmod proxy` \
 $ `sudo a2enmod proxy_http` \
@@ -217,11 +218,11 @@ $ `systemctl restart apache2`
 
 \
 f) Set TURN server \
-$ `sudo snap set camus turn.port=staticauth.openrelay.metered.ca:443?transport=tcp turn.static-auth-secret=openrelayprojectsecret` \
+$ `sudo snap set camus turn.port=staticauth.openrelay.metered.ca:443?transport=tcp turn.static-auth-secret=openrelayprojectsecret` 
 
 \
 Get Configuration \
- $ `sudo snap get camus turn` \
+ $ `sudo snap get camus turn` 
 
 \
 \
@@ -230,8 +231,8 @@ OR
 \
 \
 g) Use Twilio as Turn server for Camus \
-i) Log into https://console.twilio.com/ \
-   Get Account SID and Auth Token in Account Info section \
+i) Log into `https://console.twilio.com/` \
+   Get Account SID and Auth Token in Account Info section 
 
 \
 ii) Set camus with twilio parameters \
