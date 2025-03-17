@@ -173,7 +173,6 @@ $ `sudo snap install camus`
 
 \
 b) Apache2 Reverse proxy (for camus)
-\
 1) Enable modules \
 $ `sudo a2enmod proxy` \
 $ `sudo a2enmod proxy_http` \
