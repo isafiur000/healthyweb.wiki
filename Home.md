@@ -59,8 +59,6 @@ v) Create symlink to executable \
 vi) Direct your client browser to `http://<ip>/cgi-bin/healthyweb`
 \
 \
-\
-
 
 **TO UPDATE EXISTING APPLICATION**
 \
@@ -120,6 +118,7 @@ Change to look as
 
 \
 \
+
 **Enable SSL in Apache2**
 \
 $ `sudo apt install ssl-cert` \
@@ -133,19 +132,18 @@ $ `systemctl reload apache2` \
 \
 \
 
-\
 **Install Mozilla's pdf.js**
-1) Get files and copy to Document Root
-   $ wget https://github.com/mozilla/pdf.js/releases/download/v2.13.216/pdfjs-2.13.216-dist.zip
-   $ unzip pdfjs-2.13.216-dist.zip -d pdfjs
-   $ sudo cp -a pdfjs /var/www/html
-
-2) Edit appsettings.conf and add Viewer path
-   $ sudo nano /etc/healthyweb/appsettings.conf
-
+1) Get files and copy to Document Root \
+   $ `wget https://github.com/mozilla/pdf.js/releases/download/v2.13.216/pdfjs-2.13.216-dist.zip` \
+   $ `unzip pdfjs-2.13.216-dist.zip -d pdfjs` \
+   $ `sudo cp -a pdfjs /var/www/html` \
+\
+2) Edit appsettings.conf and add Viewer path \
+   $ `sudo nano /etc/healthyweb/appsettings.conf` 
+```
    [Application]
    PDFViewer="pdfjs/web/viewer.html"
- 
+``` 
  
    
 ##**Increase web application Timeout on inactive**
