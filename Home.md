@@ -20,11 +20,13 @@ Change  \
     server.port = 80 \
 To \
     server.port = 2000 \
-\\
+\
+\
 ii) Create directory for application \
  $ `sudo mkdir /var/www/html/docs` \
  $ `sudo chmod -R a+rwx /var/www/html/docs` \
-\\
+\
+\
 iii) TO CUSTOMIZE APPLICATION THEME \
 1) Create CSS file with application name (eg. `healthyweb.css`) and update CSS parameters \
   $ `sudo mkdir /var/www/html/css` \
@@ -36,7 +38,8 @@ iii) TO CUSTOMIZE APPLICATION THEME \
   \ 
    Sample CSS for web application \
    `https://bitnepal.safiur.com.np/healthyweb/healthyweb.css` \
-\\
+\
+\
 iv) Download and Install healthyweb web application \
   $ `sudo add-apt-repository ppa:gambas-team/gambas3` \
   $ `sudo add-apt-repository ppa:libreoffice/ppa` \
@@ -47,10 +50,12 @@ iv) Download and Install healthyweb web application \
 \
   $ `sudo gdebi gambas3-gb-web-gui_3.19.6-0ubuntu1_all.deb` \
   $ `sudo gdebi healthyweb_0.6.0-0ubuntu1_all.deb` \
-\\
+\
+\
 v) Create symlink to executable \
    $ sudo ln -s /usr/bin/healthyweb /usr/lib/cgi-bin/healthyweb \
-\\
+\
+\
 vi) Direct your client browser to http://<ip>/cgi-bin/healthyweb \
 
 
