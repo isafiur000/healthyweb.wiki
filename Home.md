@@ -32,11 +32,11 @@ iii) TO CUSTOMIZE APPLICATION THEME \
   $ `sudo mkdir /var/www/html/css` \
   $ `sudo nano /var/www/html/css/healthyweb.css` \
   (or other css depending on application name) \
- \ 
-  The default CSS used in application for Ubuntu 22.04 is \
+\
+The default CSS used in application for Ubuntu 22.04 is \
    `https://bitnepal.safiur.com.np/healthyweb/Ubuntu22.04/style.txt` \
-  \ 
-   Sample CSS for web application \
+\
+Sample CSS for web application \
    `https://bitnepal.safiur.com.np/healthyweb/healthyweb.css` \
 \
 \
