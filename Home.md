@@ -57,9 +57,9 @@ v) Create symlink to executable \
 \
 \
 vi) Direct your client browser to `http://<ip>/cgi-bin/healthyweb`
+
+
 \
-
-
 \
 **TO UPDATE EXISTING APPLICATION**
 \
@@ -144,21 +144,24 @@ $ `systemctl reload apache2` \
    PDFViewer="pdfjs/web/viewer.html"
 ``` 
  
-   
-##**Increase web application Timeout on inactive**
-1) ALter apace2 setting
-$ sudo nano /etc/apache2/apache2.conf
-Change
-    Timeout 300
-To
-    Timeout 1500
-$ systemctl restart apache2
-
-2) Change application settings
-$ sudo nano /etc/healthyweb/appsettings.conf
+\
+\   
+**Increase web application Timeout on inactive**
+1) ALter apace2 setting \
+$ `sudo nano /etc/apache2/apache2.conf`
+Change \
+    `Timeout 300` \
+To \
+    `Timeout 1500` \
+\
+$ `systemctl restart apache2`
+\
+2) Change application settings\
+$ `sudo nano /etc/healthyweb/appsettings.conf`
+```
 [Application]
 SessionTimeOut="1500"
-
+```
 
 
 ##**Camus Video chat setup**
