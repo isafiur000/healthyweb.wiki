@@ -127,7 +127,7 @@ $ `sudo make-ssl-cert generate-default-snakeoil --force-overwrite` \
 Enable ssl modules \
 $ `sudo a2ensite default-ssl` \
 $ `sudo a2enmod ssl`
-$ `systemctl reload apache2` \
+$ `systemctl reload apache2` 
 
 \
 \
