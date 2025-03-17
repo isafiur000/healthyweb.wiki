@@ -81,11 +81,11 @@ $ `sudo cp appsettings.conf /etc/healthyweb/appsettings.conf` \
 \
 ================================= OPTIONAL ============================================
 \
-**To Redirect webpage**
+**To Redirect webpage** \
 $ `sudo nano /var/www/html/index.html`
-
-Copy and paste following and save
-
+\
+Copy and paste following and save \
+```
 <!DOCTYPE html>
 <html>
    <head>
@@ -97,23 +97,26 @@ Copy and paste following and save
    <p> Redirecting to Patient page. Please wait . . . </p>
    </body>
 </html>
-
-
-
-##**Allow Cross domain request in apache2**
-
-$ sudo a2enmod headers 
-
-$ sudo nano /etc/apache2/apache2.conf
-Change to look as
-
+```
+\
+\
+**Allow Cross domain request in apache2** 
+\
+$ `sudo a2enmod headers` \
+\
+$ `sudo nano /etc/apache2/apache2.conf` \
+\
+Change to look as \
+```
 <Directory /var/www/>
 	Options Indexes FollowSymLinks
 	AllowOverride None
 	Require all granted
 	Header set Access-Control-Allow-Origin "*"
 </Directory>
-
+```
+\
+\
 
 ##**Enable SSL in Apache2**
 
