@@ -28,12 +28,12 @@ ii) Create directory for application \
 \
 \
 iii) TO CUSTOMIZE APPLICATION THEME \
-Create CSS file with application name (eg. `healthyweb.css`) and update CSS parameters \
+  Create CSS file with application name (eg. `healthyweb.css`) and update CSS parameters \
   $ `sudo mkdir /var/www/html/css` \
   $ `sudo nano /var/www/html/css/healthyweb.css` \
   (or other css depending on application name) \
  \ 
-The default CSS used in application for Ubuntu 22.04 is \
+  The default CSS used in application for Ubuntu 22.04 is \
    `https://bitnepal.safiur.com.np/healthyweb/Ubuntu22.04/style.txt` \
   \ 
    Sample CSS for web application \
