@@ -135,7 +135,7 @@ $ `systemctl reload apache2`
 1) Get files and copy to Document Root \
    $ `wget https://github.com/mozilla/pdf.js/releases/download/v2.13.216/pdfjs-2.13.216-dist.zip` \
    $ `unzip pdfjs-2.13.216-dist.zip -d pdfjs` \
-   $ `sudo cp -a pdfjs /var/www/html` \
+   $ `sudo cp -a pdfjs /var/www/html` 
 
 \
 2) Edit appsettings.conf and add Viewer path \
@@ -155,7 +155,7 @@ Change \
 To \
     `Timeout 1500` \
 \
-$ `systemctl restart apache2` \
+$ `systemctl restart apache2` 
 
 \
 2) Change application settings\
