@@ -1,6 +1,6 @@
 Welcome to the healthyweb wiki!
 
-##**SERVER AND APPLICATION SETUP**
+##SERVER AND APPLICATION SETUP
 
 1) Install and configure webserver 
 a) Lighttpd
