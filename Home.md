@@ -2,17 +2,17 @@ Welcome to the healthyweb wiki!
 
 **SERVER AND APPLICATION SETUP**
 
-1) Install and configure webserver 
-a) Lighttpd
-  $ `sudo apt install libgamin0`
-$ sudo apt-get install lighttpd
-$ sudo lighty-enable-mod cgi
-$ service lighttpd force-reload
-OR
-b) Apache2
-$ sudo apt install apache2
-$ sudo a2enmod cgid
-$ systemctl restart apache2
+1) Install and configure webserver \
+a) Lighttpd \
+  $ `sudo apt install libgamin0` \
+  $ `sudo apt-get install lighttpd` \
+  $ `sudo lighty-enable-mod cgi` \
+  $ `service lighttpd force-reload` \
+OR \
+b) Apache2 \
+  $ `sudo apt install apache2` \
+  $ `sudo a2enmod cgid` \
+  $ `systemctl restart apache2` \
 
 Change loghttpd port 80 to 2000
 $ sudo nano '/etc/lighttpd/lighttpd.conf'
