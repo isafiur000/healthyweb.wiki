@@ -166,29 +166,33 @@ SessionTimeOut="1500"
 ```
 
 
-##**Camus Video chat setup**
+**Camus Video chat setup**
+\
+a) Install camus (for video chat) \
+$ `sudo snap install camus` \
 
-a) Install camus (for video chat)
-$ sudo snap install camus
+\
+b) Apache2 Reverse proxy (for camus) \
+1) Enable modules \
+$ `sudo a2enmod proxy` \
+$ `sudo a2enmod proxy_http` \
+$ `sudo a2enmod rewrite` \
+$ `sudo a2enmod proxy_wstunnel` \
+$ `sudo a2enmod proxy_balancer`
 
-b) Apache2 Reverse proxy (for camus)
-1) Enable modules
-$ sudo a2enmod proxy
-$ sudo a2enmod proxy_http
-$ sudo a2enmod rewrite
-$ sudo a2enmod proxy_wstunnel
-$ sudo a2enmod proxy_balancer
-
-2) Listen to port 81
-$ sudo nano '/etc/apache2/ports.conf'
-and add
-
+\
+c) Listen to port 81 \
+$ `sudo nano '/etc/apache2/ports.conf'` \
+and add 
+```
 Listen 81
+```
 
-3) Set up reverse proxy to 127.0.0.1:5000
-$ sudo nano /etc/apache2/sites-available/000-default.conf
+\
+d) Set up reverse proxy to 127.0.0.1:5000 \
+$ `sudo nano /etc/apache2/sites-available/000-default.conf` \
 and add
- 
+```
 <VirtualHost *:81>
   ServerName localhost
   ProxyPreserveHost On
@@ -205,42 +209,50 @@ and add
   SSLCertificateFile	/etc/ssl/certs/ssl-cert-snakeoil.pem
   SSLCertificateKeyFile /etc/ssl/private/ssl-cert-snakeoil.key
 </VirtualHost>
+```
 
-4) Restart
-$ systemctl restart apache2
+\
+e) Restart \
+$ `systemctl restart apache2` \
 
-5) Set TURN server
-$ sudo snap set camus turn.port=staticauth.openrelay.metered.ca:443?transport=tcp turn.static-auth-secret=openrelayprojectsecret
+\
+f) Set TURN server \
+$ `sudo snap set camus turn.port=staticauth.openrelay.metered.ca:443?transport=tcp turn.static-auth-secret=openrelayprojectsecret` \
 
-GetConfiguration
- $ sudo snap get camus turn
+\
+Get Configuration \
+ $ `sudo snap get camus turn` \
 
+\\
 OR
 
-5) Use Twilio as Turn server for Camus
-i) Log into https://console.twilio.com/
-   Get Account SID and Auth Token in Account Info section
+\\
+g) Use Twilio as Turn server for Camus \
+i) Log into https://console.twilio.com/ \
+   Get Account SID and Auth Token in Account Info section \
 
-ii) Set camus with twilio parameters
-    $ sudo snap set camus twilio.account-sid=<Account SID> twilio.auth-token=<Auth Token>
+\
+ii) Set camus with twilio parameters \
+    $ `sudo snap set camus twilio.account-sid=<Account SID> twilio.auth-token=<Auth Token>`
 
-iii) Check camus Twilio status
-    $ sudo snap get camus twilio
+\
+iii) Check camus Twilio status \
+    $ `sudo snap get camus twilio`
     
-
-6) Remove configuration
- $ sudo snap set camus turn!
+\
+iv) Remove configuration \
+ $ `sudo snap set camus turn!`
  
  
- x) install xmysql for API
+**Install xmysql for API**
  
- $ sudo apt install npm
+Install npm \
+ $ `sudo apt install npm`
  
- Download xmysql from
- $ wget https://bitnepal.safiur.com.np/healthyweb/xmysql-0.7.1.tgz
+\
+ Download xmysql and install \
+ $ `wget https://bitnepal.safiur.com.np/healthyweb/xmysql-0.7.1.tgz` \
+ $ `sudo npm install -g 'xmysql-0.7.1.tgz'`
  
- 
- Install xmysql
- $ sudo npm install -g 'xmysql-0.7.1.tgz'
- 
+\
  Update credentials
