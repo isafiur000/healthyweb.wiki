@@ -1,10 +1,10 @@
 Welcome to the healthyweb wiki!
 
-**SERVER AND APPLICATION SETUP**
+##**SERVER AND APPLICATION SETUP**
 
 1) Install and configure webserver 
 a) Lighttpd
-$ sudo apt install libgamin0
+'$ sudo apt install libgamin0
 $ sudo apt-get install lighttpd
 $ sudo lighty-enable-mod cgi
 $ service lighttpd force-reload
@@ -39,7 +39,6 @@ iii) TO CUSTOMIZE APPLICATION THEME
    https://bitnepal.safiur.com.np/healthyweb/healthyweb.css
 
 
-
 iv) Download and Install healthyweb web application
   $ sudo add-apt-repository ppa:gambas-team/gambas3
   $ sudo add-apt-repository ppa:libreoffice/ppa
@@ -59,7 +58,7 @@ vi) Direct your client browser to http://<ip>/cgi-bin/healthyweb
 
 
 
-**TO UPDATE EXISTING APPLICATION**
+##**TO UPDATE EXISTING APPLICATION**
 
 rm -r newfolder
 mkdir newfolder
@@ -80,7 +79,7 @@ sudo cp appsettings.conf /etc/healthyweb/appsettings.conf
 
 ================================= OPTIONAL ============================================
 
-**To Redirect webpage**
+##**To Redirect webpage**
 $ sudo nano /var/www/html/index.html
 
 Copy and paste following and save
@@ -99,7 +98,7 @@ Copy and paste following and save
 
 
 
-**Allow Cross domain request in apache2**
+##**Allow Cross domain request in apache2**
 
 $ sudo a2enmod headers 
 
@@ -114,7 +113,7 @@ Change to look as
 </Directory>
 
 
-**Enable SSL in Apache2**
+##**Enable SSL in Apache2**
 
 $ sudo apt install ssl-cert
 $ sudo make-ssl-cert generate-default-snakeoil --force-overwrite
@@ -126,7 +125,7 @@ $ systemctl reload apache2
 
 
 
-**Install Mozilla's pdf.js**
+##**Install Mozilla's pdf.js**
 1) Get files and copy to Document Root
    $ wget https://github.com/mozilla/pdf.js/releases/download/v2.13.216/pdfjs-2.13.216-dist.zip
    $ unzip pdfjs-2.13.216-dist.zip -d pdfjs
@@ -140,7 +139,7 @@ $ systemctl reload apache2
  
  
    
-**Increase web application Timeout on inactive**
+##**Increase web application Timeout on inactive**
 1) ALter apace2 setting
 $ sudo nano /etc/apache2/apache2.conf
 Change
@@ -156,7 +155,7 @@ SessionTimeOut="1500"
 
 
 
-**Camus Video chat setup**
+##**Camus Video chat setup**
 
 a) Install camus (for video chat)
 $ sudo snap install camus
