@@ -1,7 +1,7 @@
 Welcome to the healthyweb wiki!
-
+\
 **SERVER AND APPLICATION SETUP**
-
+\
 1) Install and configure webserver \
 a) Lighttpd \
   $ `sudo apt install libgamin0` \
@@ -13,48 +13,45 @@ b) Apache2 \
   $ `sudo apt install apache2` \
   $ `sudo a2enmod cgid` \
   $ `systemctl restart apache2` \
-
+\
 Change loghttpd port 80 to 2000 \
   $ `sudo nano '/etc/lighttpd/lighttpd.conf'` \
 Change  \
     server.port = 80 \
 To \
     server.port = 2000 \
-
-
+\\
 ii) Create directory for application \
  $ `sudo mkdir /var/www/html/docs` \
  $ `sudo chmod -R a+rwx /var/www/html/docs` \
-
+\\
 iii) TO CUSTOMIZE APPLICATION THEME \
 1) Create CSS file with application name (eg. `healthyweb.css`) and update CSS parameters \
   $ `sudo mkdir /var/www/html/css` \
   $ `sudo nano /var/www/html/css/healthyweb.css` \
   (or other css depending on application name) \
-  
+ \ 
 2) The default CSS used in application for Ubuntu 22.04 is \
    `https://bitnepal.safiur.com.np/healthyweb/Ubuntu22.04/style.txt` \
-   
+  \ 
    Sample CSS for web application \
-   `https://bitnepal.safiur.com.np/healthyweb/healthyweb.css`
-
-
+   `https://bitnepal.safiur.com.np/healthyweb/healthyweb.css` \
+\\
 iv) Download and Install healthyweb web application \
-  $ sudo add-apt-repository ppa:gambas-team/gambas3
-  $ sudo add-apt-repository ppa:libreoffice/ppa
-  $ sudo apt install gdebi facter numconv locales openssl gnuplot-nox datamash wput wget sqlite3 curl poppler-utils qpdf qrencode links txt2html html2text tar gzip p7zip-full dcmtk gambas3-gb-form-stock
-
-  $ wget https://bitnepal.safiur.com.np/healthyweb/Ubuntu22.04/gambas3-gb-web-gui_3.19.6-0ubuntu1_all.deb
-  $ wget https://bitnepal.safiur.com.np/healthyweb/Ubuntu22.04/healthyweb_0.6.0-0ubuntu1_all.deb
-
-  $ sudo gdebi gambas3-gb-web-gui_3.19.6-0ubuntu1_all.deb
-  $ sudo gdebi healthyweb_0.6.0-0ubuntu1_all.deb
-
-
-v) Create symlink to executable
-   $ sudo ln -s /usr/bin/healthyweb /usr/lib/cgi-bin/healthyweb
-
-vi) Direct your client browser to http://<ip>/cgi-bin/healthyweb
+  $ `sudo add-apt-repository ppa:gambas-team/gambas3` \
+  $ `sudo add-apt-repository ppa:libreoffice/ppa` \
+  $ `sudo apt install gdebi facter numconv locales openssl gnuplot-nox datamash wput wget sqlite3 curl poppler-utils qpdf qrencode links txt2html html2text tar gzip p7zip-full dcmtk gambas3-gb-form-stock` \
+\
+  $ `wget https://bitnepal.safiur.com.np/healthyweb/Ubuntu22.04/gambas3-gb-web-gui_3.19.6-0ubuntu1_all.deb` \
+  $ `wget https://bitnepal.safiur.com.np/healthyweb/Ubuntu22.04/healthyweb_0.6.0-0ubuntu1_all.deb` \
+\
+  $ `sudo gdebi gambas3-gb-web-gui_3.19.6-0ubuntu1_all.deb` \
+  $ `sudo gdebi healthyweb_0.6.0-0ubuntu1_all.deb` \
+\\
+v) Create symlink to executable \
+   $ sudo ln -s /usr/bin/healthyweb /usr/lib/cgi-bin/healthyweb \
+\\
+vi) Direct your client browser to http://<ip>/cgi-bin/healthyweb \
 
 
 
