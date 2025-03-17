@@ -60,8 +60,10 @@ vi) Direct your client browser to `http://<ip>/cgi-bin/healthyweb`
 \
 \
 \
-**TO UPDATE EXISTING APPLICATION**
 
+
+**TO UPDATE EXISTING APPLICATION**
+\
 $ `rm -r newfolder` \
 $ `mkdir newfolder` \
 $ `cd newfolder` \
@@ -130,8 +132,8 @@ $ `systemctl reload apache2` \
 
 \
 \
-\
 
+\
 **Install Mozilla's pdf.js**
 1) Get files and copy to Document Root
    $ wget https://github.com/mozilla/pdf.js/releases/download/v2.13.216/pdfjs-2.13.216-dist.zip
