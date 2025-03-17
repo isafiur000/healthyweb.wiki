@@ -56,29 +56,31 @@ v) Create symlink to executable \
    $ `sudo ln -s /usr/bin/healthyweb /usr/lib/cgi-bin/healthyweb` \
 \
 \
-vi) Direct your client browser to `http://<ip>/cgi-bin/healthyweb` \
-
+vi) Direct your client browser to `http://<ip>/cgi-bin/healthyweb`
+\
 \
 \
 \
 
 ##**TO UPDATE EXISTING APPLICATION**
 
-rm -r newfolder
-mkdir newfolder
-cd newfolder
-cp /etc/healthyweb/Logo.JPG .
-cp /etc/healthyweb/header-logo.png .
-cp /etc/healthyweb/appsettings.conf .
-wget https://bitnepal.safiur.com.np/healthyweb/Ubuntu22.04/gambas3-gb-web-gui_3.19.6-0ubuntu1_all.deb
-wget https://bitnepal.safiur.com.np/healthyweb/Ubuntu22.04/healthyweb_0.6.0-0ubuntu1_all.deb
-
-sudo gdebi healthyweb_0.6.0-0ubuntu1_all.deb
-sudo gdebi gambas3-gb-web-gui_3.19.6-0ubuntu1_all.deb
-sudo cp Logo.JPG /etc/healthyweb/Logo.JPG
-sudo cp header-logo.png /etc/healthyweb/header-logo.png
-sudo cp appsettings.conf /etc/healthyweb/appsettings.conf
-
+$ `rm -r newfolder` \
+$ `mkdir newfolder` \
+$ `cd newfolder` \
+$ `cp /etc/healthyweb/Logo.JPG .` \
+$ `cp /etc/healthyweb/header-logo.png .` \
+$ `cp /etc/healthyweb/appsettings.conf .` \
+$ `wget https://bitnepal.safiur.com.np/healthyweb/Ubuntu22.04/gambas3-gb-web-gui_3.19.6-0ubuntu1_all.deb` \
+$ `wget https://bitnepal.safiur.com.np/healthyweb/Ubuntu22.04/healthyweb_0.6.0-0ubuntu1_all.deb` \
+\
+$ `sudo gdebi healthyweb_0.6.0-0ubuntu1_all.deb` \
+$ `sudo gdebi gambas3-gb-web-gui_3.19.6-0ubuntu1_all.deb` \
+$ `sudo cp Logo.JPG /etc/healthyweb/Logo.JPG` \
+$ `sudo cp header-logo.png /etc/healthyweb/header-logo.png` \
+$ `sudo cp appsettings.conf /etc/healthyweb/appsettings.conf` \
+\
+\
+\
 
 
 ================================= OPTIONAL ============================================
