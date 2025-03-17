@@ -60,7 +60,7 @@ vi) Direct your client browser to `http://<ip>/cgi-bin/healthyweb`
 \
 \
 \
-##**TO UPDATE EXISTING APPLICATION**
+**TO UPDATE EXISTING APPLICATION**
 
 $ `rm -r newfolder` \
 $ `mkdir newfolder` \
@@ -80,9 +80,9 @@ $ `sudo cp appsettings.conf /etc/healthyweb/appsettings.conf` \
 \
 \
 ================================= OPTIONAL ============================================
-
-##**To Redirect webpage**
-$ sudo nano /var/www/html/index.html
+\
+**To Redirect webpage**
+$ `sudo nano /var/www/html/index.html`
 
 Copy and paste following and save
 
