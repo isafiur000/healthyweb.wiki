@@ -42,8 +42,7 @@ Sample CSS for web application \
 \
 iv) Download and Install healthyweb web application \
   $ `sudo add-apt-repository ppa:gambas-team/gambas3` \
-  $ `sudo add-apt-repository ppa:libreoffice/ppa` \
-  $ `sudo apt install gdebi facter numconv locales openssl gnuplot-nox datamash wput wget sqlite3 curl poppler-utils qpdf qrencode links txt2html html2text tar gzip p7zip-full dcmtk gambas3-gb-form-stock` \
+  $ `sudo apt install gdebi gambas3-scripter facter numconv locales net-tools openssl bsdgames python3-num2words gnuplot-nox pspp datamash python3-matplotlib wput  wget sqlite3 curl poppler-utils wkhtmltopdf qpdf qrencode links txt2html html2text imagemagick tar gzip p7zip-full unzip zip dcmtk` \
 \
   $ `wget https://bitnepal.safiur.com.np/healthyweb/Ubuntu22.04/gambas3-gb-web-gui_3.19.6-0ubuntu1_all.deb` \
   $ `wget https://bitnepal.safiur.com.np/healthyweb/Ubuntu22.04/healthyweb_0.6.0-0ubuntu1_all.deb` \
