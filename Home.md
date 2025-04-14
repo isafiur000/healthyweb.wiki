@@ -242,8 +242,8 @@ iii) Check camus Twilio status \
 iv) Remove configuration \
  $ `sudo snap set camus turn!`
  
-\
 
+\
 **Install xmysql for API**
  
 Install npm \
