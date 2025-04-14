@@ -243,7 +243,6 @@ iv) Remove configuration \
  $ `sudo snap set camus turn!`
  
 \
-\ 
 
 **Install xmysql for API**
  
