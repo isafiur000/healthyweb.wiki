@@ -223,10 +223,8 @@ Get Configuration \
  $ `sudo snap get camus turn` 
 
 \
-\
 OR
 
-\
 \
 g) Use Twilio as Turn server for Camus \
 i) Log into `https://console.twilio.com/` \
