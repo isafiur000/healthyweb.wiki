@@ -257,8 +257,6 @@ Install npm \
  $ `sudo npm install -g 'xmysql-0.7.1.tgz'`
  
 \
- Update credentials
-\
-Run API \
+ Update credentials and Run API \
  $ `nohup xmysql -h <db_host> -r <own_ip> -n <port> -u <db_user> -p <db_pass> -d <dbname> > /dev/null 2>&1 &`
  
